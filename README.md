@@ -1,4 +1,4 @@
-# Atmospheric Data Scientist – Predictive Analytics & Weather Trend Modeling
+# Weather Forecasting using Machine Learning
 
 A machine learning project to predict weather conditions such as temperature, humidity, wind speed, and precipitation using historical meteorological data. Implemented with Python and popular ML libraries.
 
@@ -26,7 +26,6 @@ This repository contains code and resources for building, training, and evaluati
 
 ## Tech Stack
 
-- Python 3.xxx
 - Pandas, NumPy
 - Scikit-learn
 - logistic regression
